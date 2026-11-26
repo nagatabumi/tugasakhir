@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="leafGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6A8A4E" />
+      <stop offset="100%" stop-color="#3B4D2A" />
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DEC07E" />
+      <stop offset="100%" stop-color="#A58239" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Outer circle gold ring -->
+  <circle cx="100" cy="100" r="92" fill="#F8F3E8" stroke="url(#goldGrad)" stroke-width="6" />
+  
+  <!-- Inner leaf green medallion -->
+  <circle cx="100" cy="100" r="80" fill="url(#leafGrad)" />
+  
+  <!-- Decorative traditional rice/leaf pattern -->
+  <path d="M 60 140 C 70 120, 90 120, 100 140 C 110 120, 130 120, 140 140 C 120 155, 80 155, 60 140 Z" fill="#F8F3E8" opacity="0.9" />
+  
+  <!-- Letter P for Pecel Bu Dar -->
+  <text x="100" y="115" font-family="'Playfair Display', Georgia, serif" font-size="76" font-weight="bold" fill="#F8F3E8" text-anchor="middle">P</text>
+  
+  <!-- Star accent -->
+  <polygon points="100,28 103,36 112,36 105,41 108,49 100,44 92,49 95,41 88,36 97,36" fill="#C9A45C" />
+</svg>
